@@ -1,0 +1,35 @@
+from app.database import Base
+from app.models.entities import (
+    User,
+    CustomerProfile,
+    TechnicianProfile,
+    TechnicianLocation,
+    RepairRequest,
+    DeviceImage,
+    Diagnosis,
+    Booking,
+    RepairStatusHistory,
+    Payment,
+    Review,
+    Notification,
+    Complaint,
+    ContactMessage,
+)
+
+__all__ = [
+    "Base",
+    "User",
+    "CustomerProfile",
+    "TechnicianProfile",
+    "TechnicianLocation",
+    "RepairRequest",
+    "DeviceImage",
+    "Diagnosis",
+    "Booking",
+    "RepairStatusHistory",
+    "Payment",
+    "Review",
+    "Notification",
+    "Complaint",
+    "ContactMessage",
+]
